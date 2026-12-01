@@ -2,6 +2,14 @@
 
 Todas as mudanças relevantes deste projeto são documentadas aqui.
 
+## [Não lançado]
+
+### Adicionado
+- `DatabaseDetective_ui6_ptbr.txt`: 28 textos de interface que ainda apareciam em inglês na build atual (Custom Cases, Pesquisar Tabelas/aba, atalhos do editor, Desfazer/Refazer, mensagens de sem casos, confirmação de sair etc.). Só entram chaves que ainda não existiam nos outros dicionários.
+
+### Corrigido
+- Removida a tradução do texto de dica do campo de nome do formulário de prisão (`ENTER FULL NAME HERE...`). Com ela ativa não foi possível digitar o nome do culpado nos testes; sem ela o campo aceitou digitação.
+
 ## [0.3] - 2026-10-29
 
 ### Corrigido

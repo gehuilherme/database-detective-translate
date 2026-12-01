@@ -31,6 +31,5 @@ Skip=Pular
 Thanks!=Valeu!
 Cancel=Cancelar
 Submit Arrest=Enviar Prisão
-ENTER FULL NAME HERE...=DIGITE O NOME COMPLETO AQUI...
 Minor Crimes Division=Divisão de Crimes Menores
 Incoming Messages=Mensagens Recebidas
